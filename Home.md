@@ -1,1 +1,3 @@
-Welcome to the service-fabric-cli wiki!
+Welcome to the Service Fabric CLI Wiki.
+
+Select a page from the sidebar.
