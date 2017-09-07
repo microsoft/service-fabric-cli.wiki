@@ -1,5 +1,3 @@
-# Developer setup
-
 ## Prerequisites
 
 Before starting, install the following tools:
@@ -63,8 +61,10 @@ locally, run the following commands:
 ./scripts/verify.sh local
 ```
 
-For more detailed testing information, see the [[testing guide|testing]].
+For more detailed testing information, see the [[testing guide|Testing]].
 
 ## Guidelines
 
-Before submitting any pull requests for merging, be sure to review the requirements and suggestions outlined in the [[contributing guidelines|conventions]] documentation.
+Before submitting any pull requests for merging, be sure to review the
+requirements and suggestions outlined in the
+[[contributing guidelines|Conventions]] documentation.

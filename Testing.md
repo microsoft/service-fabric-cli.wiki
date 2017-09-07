@@ -1,5 +1,3 @@
-# Testing
-
 Three different categories of tests are used: unit tests, scenario tests,
 and live scenario tests.
 
