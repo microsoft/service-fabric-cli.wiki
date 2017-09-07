@@ -46,3 +46,15 @@ on code owners.
 The Service Fabric CLI supports the latest versions of both Python 2 and 3.
 Be sure that your code runs in both 2.7 and 3.6. The test suites should be
 run in virtual environments for both supported versions.
+
+## Command naming
+
+When creating new commands, follow these guidelines when picking a command
+syntax and name:
+
+- Simpler is better
+- Do not try to match PS names
+- Try to match API names
+- If complex actions are necessary, concatenate verbs with `-`
+- Do not use extraneous verbs like `get` and `set` as actions
+- Match Unix and Linux conventions

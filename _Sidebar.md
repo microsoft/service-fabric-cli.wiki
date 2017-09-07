@@ -4,11 +4,12 @@
   - [[Developer setup|Developer-setup]]
   - [[Testing|Testing]]
   - [[Conventions|Conventions]]
-- Commands
+- How-To
+  - [[Add a command|Add-command]]
+- Details
   - [[Command mapping|Command-mapping]]
   - [[Custom commands|Custom-commands]]
   - [[Standard commands|Standard-commands]]
-- Details
   - [[Command help strings|Command-help]]
   - [[Argument parsing|Command-params]]
   - [[Updating SF Python SDK|Updating-sdk]]
