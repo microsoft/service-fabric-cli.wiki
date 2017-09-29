@@ -5,7 +5,7 @@ Follow these steps to properly contribute code changes
 ## Fork
 
 From the GitHub repository home page, select **Fork**, this will create a copy
-of the repository under your own account. Clone this repository
+of the repository under your own account. Clone this repository.
 
 ## Making changes
 
@@ -17,7 +17,7 @@ To set up your development environment, follow the [[developer setup|Developer-s
 When making changes we suggest the following practices:
 
 - Commit with meaningful messages, it will help reviewers understand your work
-- Start with a recent commit from the `master` branch, changes based on stale changes will be rejected
+- Start with a recent commit from the `master` branch, changes based on stale commits will be rejected
 
 Be sure to also follow our [[coding conventions|Conventions]].
 
