@@ -63,8 +63,8 @@ locally, run the following commands:
 
 For more detailed testing information, see the [[testing guide|Testing]].
 
-## Guidelines
+## Conventions
 
 Before submitting any pull requests for merging, be sure to review the
 requirements and suggestions outlined in the
-[[contributing guidelines|Conventions]] documentation.
+[[coding conventions|Conventions]] documentation.

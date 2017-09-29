@@ -1,6 +1,7 @@
 [[Home|Home]]
 
 - Development
+  - [[Contributing guide|Contributing]]
   - [[Developer setup|Developer-setup]]
   - [[Testing|Testing]]
   - [[Conventions|Conventions]]
