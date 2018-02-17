@@ -4,7 +4,7 @@ sufficient to add just a mapping for the command syntax for a standard
 command.
 
 For more information about the differences between standard and custom
-commands, see the [related documentation](docs/command_logic.md).
+commands, see the [related documentation](Custom-commands.md).
 
 ## Standard command files
 

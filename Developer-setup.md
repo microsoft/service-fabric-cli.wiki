@@ -55,16 +55,32 @@ Workspace Interpreter` command.
 ## Testing
 
 Pull requests are gated on passing unit tests and PyLint. To run these checks
-locally, run the following commands:
+locally, run the following commands from root:
 
 ```bash
 ./scripts/verify.sh local
 ```
 
-For more detailed testing information, see the [[testing guide|Testing]].
+For more detailed testing information, see the [testing guide](Testing.md).
 
 ## Conventions
 
 Before submitting any pull requests for merging, be sure to review the
 requirements and suggestions outlined in the
-[[coding conventions|Conventions]] documentation.
+[coding conventions](Conventions.md) documentation.
+
+## TroubleShooting
+
+```
+'pip' is not recognized as an internal or external command
+```
+
+This error can be due to Python not being in your path.
+
+```
+The path python3 (from --python=python3) does not exist
+```
+
+This error can be due to Python not being in your path. Alternatively, you
+can provide a path to python.exe
+
