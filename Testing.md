@@ -29,6 +29,9 @@ file is then read by the test to ensure correctness. The file is then deleted.
 
 These tests can be found in `<root>/src/sfctl/tests/request_generation_test.py`
 
+Any command which generates a HTTP request to the Service Fabric cluster should
+include at least one of these tests.
+
 ## Scenario tests
 
 Scenario tests are designed to be repeatable functional tests. These tests

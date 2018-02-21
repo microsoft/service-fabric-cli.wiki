@@ -5,6 +5,7 @@
   - [[Developer setup|Developer-setup]]
   - [[Testing|Testing]]
   - [[Conventions|Conventions]]
+  - [[Checklist|Checklist]]
 - How-To
   - [[Add a command|Add-command]]
 - Details

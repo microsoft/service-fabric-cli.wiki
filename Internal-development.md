@@ -20,4 +20,6 @@ the `servicefabric` folder, including the cache folder, prior to pasting your SD
 
 After swapping, you can follow the steps to add a new command as normal.
 
-For convenience, a step by step guide to adding a standard command is provided below.
+## Documenting
+
+All public facing documentation should be placed in the help files, and not as part of docstrings in the function.
