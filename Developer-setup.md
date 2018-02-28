@@ -10,6 +10,8 @@ For more information on these tools, see the public documentation on
 [Python](https://www.python.org/downloads/) or
 [Pip](https://pip.pypa.io/en/stable/installing/)
 
+Development can be done on Windows, macOS, and Linux.
+
 ## Install module locally
 
 From the root of your cloned repo, generate a virtual environment with a
