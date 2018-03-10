@@ -10,6 +10,7 @@ This checklist comprises of things to check before submitting a pull request:
 ## Testing
 - Any new functionality should include testing. Tests which require a live cluster connection are optional, and should be avoided if possible. Non live testing is required. Suggested testing includes unit testing, as well as paths generation test, which can be found in `<root>\src\sfctl\tests\request_generation_test.py`.
 - Any new commands, command groups, or commands whose names have been changed should include a test in the `<root>\src\sfctl\tests\request_generation_test.py` to ensure that the help text is being displayed.
+- Make sure that all test assert calls include an explanatory message for ease of debugging errors.
 
 ## Conventions
 - Ensure that all new code follows PEP8 conventions (https://www.python.org/dev/peps/pep-0008/). 
