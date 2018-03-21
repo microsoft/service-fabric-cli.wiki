@@ -15,7 +15,7 @@ The generated Python SDK from Swagger can be found in the out folder. It should 
 `out\debug-AMD64\swagger-sfclient\<swagger-version>\python_sdk\azure\servicefabric`.
 Copy everything inside that folder into the site packages of your virtual environment, which 
 should be located at path (from root): 
-`<your-environment\Lib\site-packages\azure\servicefabric`. You can delete all items in
+`<your-environment>\Lib\site-packages\azure\servicefabric`. You can delete all items in
 the `servicefabric` folder, including the cache folder, prior to pasting your SDK.
 
 After swapping, you can follow the steps to add a new command as normal.
