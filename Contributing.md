@@ -11,7 +11,7 @@ of the repository under your own account. Clone this repository.
 
 Be sure that you are familiar with standard git work-flows. These include editing, committing, and pushing, prior to attempting to make changes.
 
-To set up your development environment, follow the [developer setup](Developer-setup.md) documentation.
+To set up your development environment, follow the [[developer setup|Developer-setup]] documentation.
 
 When making changes, the following practices are recommended:
 
@@ -19,7 +19,7 @@ When making changes, the following practices are recommended:
 - Start with a recent commit from the `master` branch, changes based on stale commits will be rejected
 - Ensure that all new features include automated testing
 
-Be sure to also follow the [coding conventions](Conventions.md).
+Be sure to also follow the [[coding conventions|Conventions]].
 
 ## Submitting work
 

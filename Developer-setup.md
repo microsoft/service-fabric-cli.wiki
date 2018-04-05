@@ -63,13 +63,12 @@ locally, run the following commands from root:
 ./scripts/verify.sh local
 ```
 
-For more detailed testing information, see the [testing guide](Testing.md).
+For more detailed testing information, see the [[testing guide|Testing]].
 
 ## Conventions
 
 Before submitting any pull requests for merging, be sure to review the
-requirements and suggestions outlined in the
-[coding conventions](Conventions.md) documentation.
+requirements and suggestions outlined in the [[coding conventions|Conventions]] documentation.
 
 ## TroubleShooting
 

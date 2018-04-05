@@ -4,8 +4,7 @@ This page is for Service Fabric internal developers who are adding commands that
 
 ### Setting target on local machine
 
-The easiest way to set up for internal development work is to complete the regular
-[setup steps](Developer-setup.md). After following those steps, swap out
+The easiest way to set up for internal development work is to complete the regular [[setup steps|Developer-setup]]. After following those steps, swap out
 the downloaded Python SDK with one containing the changes you want to test against.
 To swap:
 

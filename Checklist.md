@@ -15,4 +15,4 @@ This checklist lists items to check before submitting a pull request:
 - Make sure that all test assert calls include an explanatory message for ease of debugging errors.
 
 ## Conventions
-- Ensure that all new code follows PEP8 conventions (https://www.python.org/dev/peps/pep-0008/). 
+- Ensure that all new code follows [PEP8 conventions](https://www.python.org/dev/peps/pep-0008/). 
