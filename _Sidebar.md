@@ -14,7 +14,7 @@
   - [[Standard commands|Standard-commands]]
   - [[Command help strings|Command-help]]
   - [[Argument parsing|Command-params]]
-  - [[Updating SF Python SDK|Updating-sdk]]
+  - [[Updating and Publishing SF Python SDK|Updating-sdk]]
   - [[Client logic|Client-logic]]
 - Service Fabric Developers
   - [[Adding a command|Internal-development]]

@@ -1,7 +1,8 @@
-Custom commands are one type of Service Fabric command. Custom commands tend
-to require more operations, such as file I/O or HTTP request modification. For
-example, the `application upload` command is a good example of a custom
-command since it sends multiple requests and performs client file I/O.
+Custom commands are one type of Service Fabric command in the CLI. They are usually commands that are either not defined in the Service Fabric Python SDK, or are commands that require a wrapper around or modifications to the SDK.
+
+The most common reasons for requiring a custom command are that the operation requires file I/O, HTTP request modification, or simplification of standard command parameters. For
+example, the `application upload` command is a custom
+command. It sends multiple requests and performs client file I/O. 
 
 For more information about the differences between custom and standard
 commands, see the [[related documentation|Command-mapping]].

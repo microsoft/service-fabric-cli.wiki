@@ -14,16 +14,14 @@ or `cluster`. The command group should correspond to the REST API target
 entity.
 
 Write a new python function in the file that corresponds to the command
-group. The files that contain custom functions are in
+group. The files with custom functions are in
 `src/stctl/custom_<group>.py`.
 
 For more information, see the page on [[custom commands|Custom-commands]].
 
 ### Find standard command
 
-Identify what is the name of the python function in the Service Fabric Python
-SDK by inspecting the `azure-servicefabric` package. There is a class that
-contains a number of functions that correspond to the REST APIs.
+Look in the `azure-servicefabric` package for what standard commands exist. Every service fabric REST API will have a corresponding function of the same name.
 
 For more information, see the page on [[standard commands|Standard-commands]].
 
@@ -61,5 +59,10 @@ For any custom commands, add unit tests to the appropriate command group
 file in `src/sfctl/tests`. Test the logic inside your custom python function
 that you previously wrote.
 
-For standard commands where no custom python function was necessary, add
-a scenario test in `scenario_test.py` that invokes your command at least once.
+For all commands, add a paths generation test in `paths_generation_test.py`.
+
+For all commands, add a help text verification test in `help_text_test.py`.
+
+For custom commands, consider adding a scenario test in `scenario_test.py` that calls your command at least once. 
+
+For more information about testing, see [[testing|Testing]].

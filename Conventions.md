@@ -18,7 +18,8 @@ A correct example:
 # pylint: disable=too-few-public-methods
 ```
 
-If you don't know the human readable value, you can run the following in command line, which returns a list of error codes, their human readable formats, and their error messages.
+If you don't know the human readable value, you can run the following command in your virtual environment, which returns a list of error codes, their human readable formats, and their error messages.
+
 ```
 pylint --list-msgs
 ```

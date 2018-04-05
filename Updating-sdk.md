@@ -1,17 +1,17 @@
 The Service Fabric CLI uses the underlying Azure Python SDK generated from
-Azure Service Fabric Open API (swagger) specifications.
+Azure Service Fabric Open API (Swagger) specifications.
 
 When making changes to the API specification, it is important to propagate all
-the changes to the CLI. This way, customers who use the CLI stay up to date.
+the changes from Swagger to the CLI. This way, customers who use the CLI stay current.
 
-Follow these steps to update the CLI when making changes to the API
+Follow these instructions to update the CLI when making changes to the API
 specifications.
 
 ## Required files
 
 Specifications are written using the Open API standard with Swagger. There
 is generally one `servicefabric.json` file or `servicefabric.yml` file that
-contains the entire specification.  In addition there may be some examples
+contains the entire specification.  In addition, there may be some examples
 in relative paths. Therefore you will need:
 
 - `servicefabric.json`, a single file with the full specification
@@ -20,7 +20,7 @@ in relative paths. Therefore you will need:
 ### For MS (internal) contributors
 
 For each new release of Service Fabric, these files can be found in a build of
-the SF-Swagger repository. This has commonly been
+the SF-Swagger repository. The path has commonly been
 `out\debug-AMD64\swagger-sfclient\<version>`, where `<version>` is the latest
 version available.
 
@@ -32,7 +32,7 @@ repository.
 The CLI uses the [data plane specification](https://github.com/Azure/azure-rest-api-specs/blob/current/specification/servicefabric/data-plane/Microsoft.ServiceFabric).
 
 Follow the standard contribution guidelines to update all the files to their
-latest version. This includes the examples and the main `servicefabric.json`
+latest version. Update includes the examples and the main `servicefabric.json`
 specification.
 
 ### Selecting a version
@@ -40,9 +40,9 @@ specification.
 If there are minor updates that are fixes for an existing Service Fabric
 runtime version, update the files in place.
 
-If the APIs are being updated for a major or minor release for a new Service
+When the APIs are being updated for a major or minor release for a new Service
 Fabric runtime version, create a subdirectory in the folder with the major,
-minor and build version number. So if this was a new release of Service Fabric
+minor, and build version number. If this release is a new release of Service Fabric
 10.0, the folder name should be `10.0`. If it is a new CU of an existing
 version, the folder name should be `10.0.1`.
 
@@ -57,7 +57,7 @@ create a new issue in the
 [python SDK repo](https://github.com/Azure/azure-sdk-for-python/).
 
 Someone will pick up the request and publish a new package. This package
-is commonly called `azure-servicefabric`. Once the package has been published
+is commonly called `azure-servicefabric`. Once the package has been published,
 it can be absorbed in the CLI.
 
 ## Switch to latest package in CLI

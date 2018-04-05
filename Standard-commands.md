@@ -31,8 +31,7 @@ that gets mapped to the CLI syntax `sfctl cluster health`.
 
 ## Test
 
-Once the command has a mapping, be sure to include Nose test cases for the
-command logic. The tests should be added as functions that include the
-phrase `test` at the end of the function name.
+Once the command has a mapping in `commands.py`, be sure to include tests for the command. If adding new tests, the tests should be added as functions that include the
+phrase `test` at the start of the function name.
 
 All of the unit tests are under the `src/sfctl/tests` folder.

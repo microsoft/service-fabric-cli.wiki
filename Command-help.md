@@ -33,12 +33,12 @@ property, see the following sections:
 
 ### Summaries
 
-Commands, command groups, and parameters can all contain `short-summary`
+Commands, command groups, and parameters can all have `short-summary`
 properties. Parameter short summaries are displayed alongside parameters when
 requesting command help. Command short summaries are displayed when request
 command group help.
 
-Furthermore, commands can contain a `long-summary` property that is shown
+Furthermore, commands can have a `long-summary` property that is shown
 when help is requested for the specific command. A long summary is a more
 detailed description.
 
