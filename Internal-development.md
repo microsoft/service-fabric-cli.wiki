@@ -21,7 +21,7 @@ After swapping, you can follow the instructions add a new command as normal.
 
 ### Setting target for Travis CI
 
-If this step is needed for development, it means that the Travis CI checks will fail using the public python SDK. To get around this issue, copy the SDK from the swagger out folder into `<root>/customSDK`. The path should contain `<root>/customSDK/servicefabric/service_fabric_client_ap_is.py`.
+If this step is needed for development, it means that the Travis CI checks will fail using the public python SDK. To get around this issue, copy the SDK from the swagger out folder into `<root>/customSDK`. The path should then contain `<root>/customSDK/servicefabric/service_fabric_client_ap_is.py`.
 
 Travis CI will pick up this uploaded custom SDK if there is an 'Unreleased' section in the README file.
 
