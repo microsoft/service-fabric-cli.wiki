@@ -2,6 +2,10 @@ This page is for Service Fabric internal developers who are adding commands that
 
 ## Setting Target to Unreleased Python SDK
 
+If your change / addition for the Service Fabric CLI takes dependence on unpublished Swagger specs, then you will have to configure both your local machine and Github Travis CI to target the newest python SDK (generated from Swagger) for testing and validation. You will need to set target separately for your local machine and Travis CI.
+
+Do not make changes to the generated SDK. The SDK uploaded to the `customSDK` folder in the repo will be removed prior to each release. Testing and validation will be performed against the released SDK prior to publication, so any changes in customSDK will be lost and validation will fail.
+
 ### Setting target on local machine
 
 The easiest way to set up for internal development work is to complete the regular [[setup steps|Developer-setup]]. After following those steps, swap out
@@ -18,6 +22,8 @@ Copy everything inside the swagger `out\debug-AMD64...\servicefabric` folder int
 the `servicefabric` folder, including the cache folder, prior to pasting your SDK.
 
 After swapping, you can follow the instructions add a new command as normal.
+
+**Do not make changes to the generated SDK.**
 
 ### Setting target for Travis CI
 
