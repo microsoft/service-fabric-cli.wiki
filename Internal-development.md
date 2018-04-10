@@ -31,6 +31,8 @@ If this step is needed for development, it means that the Travis CI checks will 
 
 Travis CI will pick up this uploaded custom SDK if there is an 'Unreleased' section in the README file.
 
+Check in changes for the custom SDK in a separate PR to keep clutter low. 
+
 ## Documenting
 
 All public facing documentation should be placed in the help files rather than as function docstring. Avoid copying the help documents directly from `service_fabric_client_ap_is.py`. 
