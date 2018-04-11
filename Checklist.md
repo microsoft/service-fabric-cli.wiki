@@ -1,5 +1,9 @@
 This checklist lists items to check before submitting a pull request:
 
+## Usability
+
+- Minimize JSON inputs where possible. If the command inputs can be split up into simple types, such as strings and integers, then do so.
+
 ## Documentation
 
 - Ensure that the PR has a descriptive summary.
