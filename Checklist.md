@@ -29,4 +29,6 @@ This checklist lists items to check before submitting a pull request:
 
 - If adding a new dependency in `<root>\src\setup.py`, make sure to include it in `<root>\requirements.txt` as well.
 
+## Misc
+
 - Ensure that all new code follows [PEP8 conventions](https://www.python.org/dev/peps/pep-0008/). 
