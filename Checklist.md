@@ -8,10 +8,15 @@ This checklist lists items to check before submitting a pull request:
 
 - Ensure that the PR has a descriptive summary.
 - Update the `<root>\CODEOWNERS` file as appropriate. Instruction for how to add is included in the file itself.
-- Update the `<root>\src\README.rst` file to summarize the changes included in the pull request. If required by semantic versioning, include change logs under a new version. Include the PR number at the end of each entry, with format `New feature (#70)` where 70 is the pull request number.
-- In the `<root>\src\README.rst` file, all new entries that are not published yet should be marked as 'Unreleased'.
 - For each new command added, make sure appropriate documentation is added to the corresponding help file.
 - If your command has a custom help text section, check that the content is still current.
+
+## README File
+
+- Update the `<root>\src\README.rst` file to summarize the changes included in the pull request. If required by semantic versioning, include change logs under a new version. Include the PR number at the end of each entry, with format `New feature (#70)` where 70 is the pull request number.
+- In the `<root>\src\README.rst` file, all new entries that are not published yet should be marked as 'Unreleased'.
+- Do not add a period at the end of the line.
+- Use present tense.
 
 ## Testing
 
@@ -20,7 +25,7 @@ This checklist lists items to check before submitting a pull request:
 - Make sure that all test assert calls include an explanatory message for ease of debugging errors.
 - Test method names must start with `test_`. Otherwise, they will not be picked up by nose2 test finder. However, test file names can end in `_test.py`.
 
-## Misc
+## Dependencies 
 
 - If adding a new dependency in `<root>\src\setup.py`, make sure to include it in `<root>\requirements.txt` as well.
 
