@@ -11,7 +11,7 @@ This checklist lists items to check before submitting a pull request:
 - For each new command added, make sure appropriate documentation is added to the corresponding help file.
 - If your command has a custom help text section, check that the content is still current.
 - Custom commands should provide examples in the help files unless inputs are very simple and obvious.
-- With any inputs which are not overly obvious, please provide examples in the help files.
+- With any inputs which are not overly obvious, please provide examples in the help files. See [knack documentation](https://github.com/Microsoft/knack/blob/master/docs/help.md) for instructions on adding examples.
 
 ## README File
 
