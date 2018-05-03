@@ -27,6 +27,7 @@ This checklist lists items to check before submitting a pull request:
 - Any new commands, command groups, or commands whose names have been changed, should include a test in the file `<root>\src\sfctl\tests\help_text_test.py`. This test helps ensure that the help text is present and displayed correctly.
 - Make sure that all test assert calls include an explanatory message for ease of debugging errors.
 - Test method names must start with `test_`. Otherwise, they will not be picked up by nose2 test finder. However, test file names can end in `_test.py`.
+- If you've added new tests, make sure that the automated testing is finding the new tests.
 
 ## Dependencies 
 
