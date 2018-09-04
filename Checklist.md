@@ -8,7 +8,7 @@ This checklist lists items to check before submitting a pull request:
 
 - Ensure that the PR has a descriptive summary.
 - Update the `<root>\CODEOWNERS` file as appropriate. Instruction for how to add is included in the file itself.
-- For each new command added, make sure appropriate documentation is added to the corresponding help file.
+- For each new command / command group added, make sure appropriate documentation is added to the corresponding help file.  For commands, this is only required if you have a swagger command override (a custom command). Each new group of commands added always needs custom help text.
 - If your command has a custom help text section, check that the content is still current.
 - Custom commands should provide examples in the help files unless inputs are very simple and obvious.
 - With any inputs which are not overly obvious, please provide examples in the help files. See [knack documentation](https://github.com/Microsoft/knack/blob/master/docs/help.md) for instructions on adding examples.
