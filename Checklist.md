@@ -23,7 +23,7 @@ This checklist lists items to check before submitting a pull request:
 ## Testing
 
 - Any new functionality should include testing. Tests that require a live cluster connection are optional, and should be avoided if possible. 
-- Non live testing is required. Suggested testing includes unit testing, as well as paths generation test, which can be found in `<root>\src\sfctl\tests\request_generation_test.py`. Each command should have a corresponding test in request_generation_test, not only custom commands.
+- Non live testing is required. Suggested testing includes unit testing, as well as paths generation test, which can be found in `<root>\src\sfctl\tests\request_generation_test.py`. Each command should have a corresponding test in request_generation_test, not only custom commands. Make sure to include all the possible parameters in this test. Create more than one call to `validate_command` if required.
 - Any new commands, command groups, or commands whose names have been changed, should include a test in the file `<root>\src\sfctl\tests\help_text_test.py`. This test helps ensure that the help text is present and displayed correctly.
 - Make sure that all test assert calls include an explanatory message for ease of debugging errors.
 - Test method names must start with `test_`. Otherwise, they will not be picked up by nose2 test finder. However, test file names can end in `_test.py`.
@@ -31,7 +31,7 @@ This checklist lists items to check before submitting a pull request:
 
 ## Dependencies 
 
-- If adding a new dependency in `<root>\src\setup.py`, make sure to include it in `<root>\requirements.txt` as well.
+- If adding a new runtime dependency, make sure it is listed in `<root>\src\setup.py`. If adding a test dependency, make sure to include it in `<root>\requirements.txt`.
 
 ## Misc
 
