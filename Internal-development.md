@@ -21,6 +21,8 @@ Copy everything inside the swagger `out\debug-AMD64...\servicefabric` folder int
 `<your-environment>\Lib\site-packages\azure\servicefabric`. You can delete all items in
 the `servicefabric` folder, including the cache folder, prior to pasting your SDK.
 
+If you do not find the site packages being used by sfctl in the location mentioned above, or if you don't see your changes reflected, you can verify the path by running `pip show azure-servicefabric` which will show you where the package is being loaded from. Once you have that location, replace the package there instead.
+
 After swapping, you can follow the instructions add a new command as normal.
 
 **Do not make changes to the generated SDK.**
